@@ -1,0 +1,24 @@
+# Runtime data and individual downloads
+/app/
+/work/
+Data/
+*.part
+*.state
+*.state.new
+tasks.json
+tasks.json.new
+
+# Local tools and build products
+.vs/
+.vscode/
+__pycache__/
+*.py[cod]
+*.exe
+*.pdb
+*.user
+*.zip
+*.log
+.env
+.env.*
+Thumbs.db
+Desktop.ini
